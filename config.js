@@ -19,24 +19,24 @@
 window.BDAY_CONFIG = {
 
   /* ---------- 1. Who it's for --------------------------------------------- */
-  name: "Baabyy",        // her name, the way you'd write it in a sentence
-  nickname: "Baby",      // what you call her. "" = use her name instead
+  name: "Anuska",        // her name, the way you'd write it in a sentence
+  nickname: "Sneha",      // what you call her. "" = use her name instead
   lights: "",            // what the sign spells at the big moment.
                          // "" = her name. Up to 20 letters; spaces allowed.
                          // Examples: "BAABYY", "HBD BABY". Two words can wrap to two lines.
   portrait: "assets/images/person.png",   // her picture for the "Starring" slide. "" = none
 
   /* ---------- 2. Who it's from -------------------------------------------- */
-  from: "",              // your name. "" = your name is never shown anywhere
+  from: "Harishankar",              // your name. "" = your name is never shown anywhere
   replyLink: "",         // optional: a link she can tap at the very end to message you,
                          // e.g. "https://wa.me/6281234567890". "" = no button
 
   /* ---------- 3. Dates and clocks ----------------------------------------- */
-  birthdayDate: "",      // optional, written "YYYY-MM-DD", e.g. "2026-12-01".
+  birthdayDate: "2026-12-26",      // optional, written "YYYY-MM-DD", e.g. "2026-12-01".
                          // Before midnight of that day the page stays locked and shows
                          // a countdown. "" = never locked.
                          // Testing? Open index.html?preview to skip the lock.
-  locale: "en-US",       // how dates are written: "en-US", "en-GB", "id-ID", ...
+  locale: "en-GB",       // how dates are written: "en-US", "en-GB", "id-ID", ...
   clock: "12h",          // "12h" shows 12:03 AM, "24h" shows 00:03
 
   /* ---------- 4. The cake -------------------------------------------------- */
@@ -75,71 +75,52 @@ window.BDAY_CONFIG = {
   // No empty lines at all? Then the lines are grouped into cards of about 3.
   // Every word is shown exactly as you type it.
   message: `
-Today is...
-as beautiful as other days
+Happy birthday, my Sneha ❤️
+Today is all about you.
 
-but you realize
-another year has gone
-in a blink of the eyes
+I wish I could be beside you
+and see that beautiful smile
+as you make your birthday wish.
 
-however
-Do you know..?
-today is just special
-so special to you
+This year wasn't easy for us.
+We had our ups and downs,
+our misunderstandings and our silence.
 
-that's why
-Let's make it...
-the best celebration ever
+But through it all,
+one thing never changed:
+I still love you.
 
-and let me share...
-a piece of happiness to you
-I made all this...
-as a birthday present to you
+I'm sorry for the times
+my words or actions hurt you.
+I want to listen and understand better.
 
-I'm glad we met on zzz
-thanks for the friendship we made
-thanks for everything
+I hope we can both be honest,
+respect each other's feelings,
+and avoid hurting each other.
 
-I wish you all the best
-May your life be at ease
-May all your wishes come true
+I know our family situation
+has made things difficult.
+After I get a job and become stable,
+I want to talk to our families
+and do my best to sort things out.
 
-Remember
-your ambitions
-you live as a free bird...
-flying in the blue sky
+I can't promise an easy road,
+but I can promise to keep trying
+with honesty, patience and respect.
 
-Now things are different...
-real story of your life
-is just about to begin
-indeed..
+You don't have to decide anything today.
+Today, I just want you to be happy.
 
-but...
-don't worry
+May this year bring you peace,
+success, beautiful memories,
+and every reason to smile.
 
-because...
-God has your back
-
-and
-this year will be better
-and I hope
-you'll find...
-happiness along the way
-
-keep your spirit up
-enjoy every single moment...
-that you experience today
-
-fill it with your most beautiful smile
-and make it the best memory..
-
-lastly...
-I'd like to wish you one more time
-a very happy birthday babyy ❤️
+Happy birthday, Anuska.
+I love you, always. ❤️
 `,
 
   /* ---------- 8. Analytics (optional) -------------------------------------- */
-  googleAnalyticsId: "G-8SQ2H9J48M",   // "" = no tracking script is loaded at all
+  googleAnalyticsId: "",   // "" = no tracking script is loaded at all
 
   /* ---------- 9. Every word on the screen ---------------------------------- */
   // Reword or translate anything below. Words in {curly braces} are filled in
